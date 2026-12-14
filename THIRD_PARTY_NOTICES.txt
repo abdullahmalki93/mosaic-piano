@@ -1,6 +1,14 @@
 MOSAIC PIANO — THIRD-PARTY NOTICES
 ==================================
 
+Licence scope
+-------------
+The MIT licence in LICENSE covers the source code written for this project
+(src/, tools/, build files). It does not relicense the third-party works
+below, which keep their own terms. In particular the piano samples in
+assets/ are CC BY 3.0 (attribution required), and the song excerpts remain
+the property of their respective owners.
+
 Mosaic Piano includes or bundles the following third-party works.
 
 1. Salamander Grand Piano (audio samples)
