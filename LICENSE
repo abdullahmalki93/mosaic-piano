@@ -19,15 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Scope note
-
-This licence covers the source code in this repository. Bundled third-party
-works keep their own licences, listed in THIRD_PARTY_NOTICES.txt:
-
-- Piano samples: Salamander Grand Piano by Alexander Holm, CC BY 3.0.
-- Song excerpts: titles and melodies remain the property of their respective
-  owners; only short 21-note transcriptions are included, without lyrics.
-- pygame, arabic-reshaper, python-bidi, SDL: see THIRD_PARTY_NOTICES.txt.
