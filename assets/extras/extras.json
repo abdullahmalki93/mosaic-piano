@@ -1,0 +1,53 @@
+{
+  "sample_rate": 44100,
+  "notes": [
+    {
+      "file": "f4.wav",
+      "midi": 65,
+      "source": "note_12.wav",
+      "semitones_shifted": 1,
+      "duration": 4.2,
+      "peak": 0.8174
+    },
+    {
+      "file": "fsharp4.wav",
+      "midi": 66,
+      "source": "note_13.wav",
+      "semitones_shifted": -1,
+      "duration": 4.2,
+      "peak": 0.6114
+    },
+    {
+      "file": "gsharp4.wav",
+      "midi": 68,
+      "source": "note_14.wav",
+      "semitones_shifted": -1,
+      "duration": 4.2,
+      "peak": 0.7298
+    },
+    {
+      "file": "b4.wav",
+      "midi": 71,
+      "source": "note_15.wav",
+      "semitones_shifted": -1,
+      "duration": 4.2,
+      "peak": 0.6312
+    },
+    {
+      "file": "dsharp5.wav",
+      "midi": 75,
+      "source": "note_17.wav",
+      "semitones_shifted": -1,
+      "duration": 4.2,
+      "peak": 0.5385
+    },
+    {
+      "file": "f5.wav",
+      "midi": 77,
+      "source": "note_17.wav",
+      "semitones_shifted": 1,
+      "duration": 4.2,
+      "peak": 0.5387
+    }
+  ]
+}

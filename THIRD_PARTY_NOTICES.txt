@@ -1,0 +1,86 @@
+MOSAIC PIANO — THIRD-PARTY NOTICES
+==================================
+
+Mosaic Piano includes or bundles the following third-party works.
+
+1. Salamander Grand Piano (audio samples)
+------------------------------------------
+Work: Salamander Grand Piano, recorded by Alexander Holm.
+License: Creative Commons Attribution 3.0 Unported (CC BY 3.0).
+License text: https://creativecommons.org/licenses/by/3.0/legalcode
+Source: https://github.com/Tonejs/audio/tree/master/salamander
+
+The game uses 31 piano notes derived from the Salamander samples (25 pentatonic
+grid notes plus F4, F#4, G#4, B4, D#5 and F5 for the song motifs). The samples
+were modified for this project: selected roots were downmixed/resampled to
+44.1 kHz stereo, pitch-shifted by at most one semitone, trimmed to 4.2 seconds,
+high-pass filtered, given a synthesized room reverb, and normalized to a shared
+peak level. No endorsement by the author is implied.
+
+1b. Song motifs
+---------------
+The game uses short 21-note excerpts of ten mainstream songs. Letter-note
+transcriptions were taken from NoobNotes (https://noobnotes.net/) and La Touche
+Musicale (https://latouchemusicale.com/), then transposed into the playable
+range. The songs are:
+
+- "Shape of You" by Ed Sheeran
+- "One Love" by Bob Marley
+- "Still D.R.E." by Dr. Dre
+- "Blinding Lights" by The Weeknd
+- "Billie Jean" by Michael Jackson
+- "Take On Me" by a-ha
+- "Eye of the Tiger" by Survivor
+- "Africa" by Toto
+- "Never Gonna Give You Up" by Rick Astley
+- "Smells Like Teen Spirit" by Nirvana
+
+All song titles, melodies and copyrights remain the property of their
+respective owners. Only short identifying excerpts are included, without
+lyrics, for a personal non-commercial music game. No endorsement is implied.
+
+2. pygame
+---------
+pygame 2.6.1, Copyright (c) 2000-2024 pygame developers.
+License: GNU Lesser General Public License (LGPL) 2.1.
+Project: https://www.pygame.org/
+License text: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+
+3. Arabic Reshaper
+------------------
+Arabic Reshaper, Copyright (c) 2015 Mostafa Samir.
+License: MIT.
+Project: https://github.com/Mostafa-Samir/arabic-reshaper
+
+4. python-bidi
+--------------
+python-bidi, Copyright (c) 2006-2024 Meir Kriheli and contributors.
+License: GNU Lesser General Public License (LGPL) 2.1.
+Project: https://github.com/MeirKriheli/python-bidi
+License text: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+
+5. Python
+---------
+Python 3.10, Copyright (c) Python Software Foundation.
+License: Python Software Foundation License Version 2.
+Project: https://www.python.org/
+License text: https://docs.python.org/3/license.html
+
+6. SDL / SDL_mixer / SDL_image / SDL_ttf
+----------------------------------------
+pygame is built on Simple DirectMedia Layer and related libraries.
+SDL: zlib license, https://www.libsdl.org/license.php
+SDL_mixer: zlib license, https://github.com/libsdl-org/SDL_mixer
+SDL_ttf: zlib license, https://github.com/libsdl-org/SDL_ttf
+
+7. PyInstaller bootloader
+-------------------------
+The executable is produced with PyInstaller.
+PyInstaller: GPL 2.0 with a special exception that permits distribution of
+bundled applications; the bootloader is covered by the exception.
+Project: https://pyinstaller.org/
+License: https://pyinstaller.org/en/stable/license.html
+
+---------------------------------------------------------------------------
+The text above is provided for attribution and compliance. It does not modify
+the terms of any license. Full license texts are available at the links above.

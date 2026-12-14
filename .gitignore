@@ -1,0 +1,13 @@
+# build output
+build/
+dist/
+*.spec.bak
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# test artefacts
+selftest*.json

@@ -1,0 +1,3 @@
+pygame==2.6.1
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.2
