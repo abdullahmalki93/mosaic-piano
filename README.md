@@ -1,5 +1,7 @@
 # Mosaic Piano
 
+[![checks](https://github.com/abdullahmalki93/mosaic-piano/actions/workflows/ci.yml/badge.svg)](https://github.com/abdullahmalki93/mosaic-piano/actions/workflows/ci.yml)
+
 **بيانو تفاعلي ملء الشاشة، مبني من مربّعات صغيرة.**
 
 كل مربّع نغمة. اضغطه — يمين أو يسار — فيصدر صوتاً ويضيء. المربّعات متجاورة على شبكة خُماسية النغمة، فأي مجموعة صغيرة تضغطها تصنع كورد متناغم بلا أن تفهم نظرية موسيقى.
@@ -69,6 +71,16 @@ pyinstaller MosaicPiano.spec
 ```
 
 الناتج `dist/MosaicPiano.exe` — ملف واحد، بلا تثبيت، بلا إنترنت. حجمه ~60 ميغابايت لأن pygame وSDL محزومان داخله.
+
+## الاختبارات
+
+`tests/test_data.py` يتحقق من سلامة البيانات بلا pygame ولا شاشة، ويعمل على أي CI:
+
+```bash
+py -3 tests/test_data.py
+```
+
+يفحص: 25 عينة موجودة وبالحجم الكامل، ترددات `notes.json`، 10 أغانٍ × 21 خطوة، أن كل نغمة تطلبها الأغنية لها عينة، وسلامة الأيقونة. ملف `.github/workflows/ci.yml` يشغّله على كل push.
 
 ## اختبار ذاتي
 
