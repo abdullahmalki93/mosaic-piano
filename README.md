@@ -1,7 +1,5 @@
 # Mosaic Piano
 
-[![checks](https://github.com/abdullahmalki93/mosaic-piano/actions/workflows/ci.yml/badge.svg)](https://github.com/abdullahmalki93/mosaic-piano/actions/workflows/ci.yml)
-
 **بيانو تفاعلي ملء الشاشة، مبني من مربّعات صغيرة.**
 
 كل مربّع نغمة. اضغطه — يمين أو يسار — فيصدر صوتاً ويضيء. المربّعات متجاورة على شبكة خُماسية النغمة، فأي مجموعة صغيرة تضغطها تصنع كورد متناغم بلا أن تفهم نظرية موسيقى.
